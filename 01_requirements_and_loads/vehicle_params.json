@@ -1,0 +1,35 @@
+{
+  "vehicle": {
+    "total_mass_kg": 680.0,
+    "front_weight_dist": 0.46,
+    "wheelbase_m": 3.000,
+    "front_track_m": 1.600,
+    "rear_track_m": 1.550,
+    "cg_height_m": 0.285,
+    "tire_radius_m": 0.330,
+    "air_density_kg_m3": 1.225,
+    "cl_a_m2": 3.20,
+    "cd_a_m2": 1.15,
+    "aero_front_balance": 0.44
+  },
+  "hardpoints_front_right_m": {
+    "contact_patch": [0.000, -0.800, 0.000],
+    "wheel_center": [0.000, -0.800, 0.330],
+    "upper_wishbone_upright": [-0.015, -0.715, 0.455],
+    "upper_wishbone_chassis_fore": [0.160, -0.340, 0.430],
+    "upper_wishbone_chassis_aft": [-0.190, -0.340, 0.425],
+    "lower_wishbone_upright": [0.010, -0.735, 0.195],
+    "lower_wishbone_chassis_fore": [0.180, -0.310, 0.185],
+    "lower_wishbone_chassis_aft": [-0.180, -0.310, 0.180],
+    "track_rod_upright": [-0.085, -0.725, 0.240],
+    "track_rod_chassis": [-0.095, -0.320, 0.235],
+    "pushrod_upright": [0.005, -0.680, 0.220],
+    "pushrod_chassis": [0.010, -0.350, 0.510]
+  },
+  "load_cases": {
+    "LC1_max_braking": {"ax_g": -4.5, "ay_g": 0.0, "az_g": 1.0, "speed_kph": 240.0},
+    "LC2_max_cornering_left": {"ax_g": 0.0, "ay_g": 3.8, "az_g": 1.0, "speed_kph": 190.0},
+    "LC3_combined_trail_braking": {"ax_g": -3.0, "ay_g": 2.5, "az_g": 1.0, "speed_kph": 160.0},
+    "LC4_kerb_strike": {"ax_g": -1.0, "ay_g": 1.5, "az_g": 3.0, "speed_kph": 140.0}
+  }
+}
